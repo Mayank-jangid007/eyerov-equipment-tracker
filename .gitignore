@@ -1,0 +1,7 @@
+node_modules
+.next
+.env
+*.db
+EXPLAIN.md
+demo/
+VIDEO_SCRIPT.md
